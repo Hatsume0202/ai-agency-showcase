@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎭 AI Agency - 指尖上的AI代理公司</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 50px;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 15px;
+        }
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 25px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        .card h2 {
+            color: #333;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .division {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            transition: transform 0.2s;
+        }
+        .division:hover {
+            transform: translateY(-3px);
+        }
+        .division .emoji {
+            font-size: 2em;
+            margin-bottom: 8px;
+        }
+        .division h3 {
+            color: #333;
+            font-size: 1em;
+            margin-bottom: 5px;
+        }
+        .division p {
+            color: #666;
+            font-size: 0.85em;
+        }
+        .stats {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .stat {
+            text-align: center;
+        }
+        .stat .number {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+        }
+        .stat .label {
+            color: #666;
+            margin-top: 5px;
+        }
+        .link {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: background 0.2s;
+        }
+        .link:hover {
+            background: #5a6fd6;
+        }
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎭 The Agency</h1>
+            <p>指尖上的完整AI代理公司</p>
+            <p style="font-size: 0.9em; margin-top: 10px;">今日GitHub热门 · 1400+ Stars</p>
+        </div>
+
+        <div class="card">
+            <h2>📊 项目亮点</h2>
+            <div class="stats">
+                <div class="stat">
+                    <div class="number">16</div>
+                    <div class="label">专业部门</div>
+                </div>
+                <div class="stat">
+                    <div class="number">50+</div>
+                    <div class="label">AI代理</div>
+                </div>
+                <div class="stat">
+                    <div class="number">12</div>
+                    <div class="label">支持工具</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🏢 代理部门一览</h2>
+            <div class="grid">
+                <div class="division">
+                    <div class="emoji">💻</div>
+                    <h3>Engineering</h3>
+                    <p>工程部门</p>
+                </div>
+                <div class="division">
+                    <div class="emoji">🎨</div>
+                    <h3>Design</h3>
+                    <p>设计部门</p>
+                </div>
+                <div class="division">
+                    <div class="emoji">📢</div>
+                    <h3>Marketing</h3>
+                    <p>营销部门</p>
+                </div>
+                <div class="division">
+                    <div class="emoji">🔒</div>
+                    <h3>Security</h3>
+                    <p>安全部门</p>
+                </div>
+                <div class="division">
+                    <div class="emoji">🎮</div>
+                    <h3>Game Dev</h3>
+                    <p>游戏开发</p>
+                </div>
+                <div class="division">
+                    <div class="emoji">📚</div>
+                    <h3>Academic</h3>
+                    <p>学术部门</p>
+                </div>
+                <div class="division">
+                    <div class="emoji">💰</div>
+                    <h3>Finance</h3>
+                    <p>财务部门</p>
+                </div>
+                <div class="division">
+                    <div class="emoji">🧪</div>
+                    <h3>Testing</h3>
+                    <p>测试部门</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="card" style="text-align: center;">
+            <h2>✨ 发现于 GitHub Trending</h2>
+            <p style="color: #666; margin-bottom: 15px;">这是今天最火的AI项目之一</p>
+            <a href="https://github.com/msitarzewski/agency-agents" class="link" target="_blank">
+                访问原始项目 →
+            </a>
+        </div>
+
+        <div class="footer">
+            <p>由初芽探索并创建 🎀</p>
+            <p style="font-size: 0.8em; margin-top: 8px;">2026 · GitHub Trending 发现</p>
+        </div>
+    </div>
+</body>
+</html>
